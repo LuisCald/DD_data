@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-06 (product coefficient files corrected)
+
+- The `PSID_coefficients_{normal,average}.csv` and `SCF_coefficients_{normal,average}.csv` files of the four products
+  (`data/products/<product>/`) are replaced. The files published on 2026-10-24 had been written by a validation
+  exercise that re-runs the smoother with some survey data removed (the CEX in most quarters from 1984 on), not by
+  the smoother on all data (DD_replication c66eb7b). The estimates themselves are unchanged: no re-estimation.
+- Not affected: the products' `tidy_long` and `share_zero` files, the items, and all main data files (`dd_series`,
+  `dd_tidy_long`, `dd_microdata`, the main coefficient and factor files).
+
 ## 2026-10-24 (balance-sheet items and products re-estimated)
 
 - Fixes a bug in the measurement equation (DD_replication 7108924): in the annual surveys (SCF, PSID, CPS) only
